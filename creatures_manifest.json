@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Wyvern_Fire",
+    "name": "Fire Wyvern",
+    "bp": "Wyvern_Character_BP_Fire_C",
+    "biome": "Dragons_Scar",
+    "weight": 0.15,
+    "tameable": "Egg_Steal"
+  },
+  {
+    "id": "Wyvern_Poison",
+    "name": "Poison Wyvern",
+    "bp": "Wyvern_Character_BP_Poison_C",
+    "biome": "Dragons_Scar",
+    "weight": 0.15,
+    "tameable": "Egg_Steal"
+  },
+  {
+    "id": "Wyvern_Lightning",
+    "name": "Lightning Wyvern",
+    "bp": "Wyvern_Character_BP_Lightning_C",
+    "biome": "Dragons_Scar",
+    "weight": 0.15,
+    "tameable": "Egg_Steal"
+  },
+  {
+    "id": "Wyvern_Ice",
+    "name": "Ice Wyvern",
+    "bp": "Ragnarok_Wyvern_Override_Ice_C",
+    "biome": "Murder_Snow",
+    "weight": 0.12,
+    "tameable": "Egg_Steal"
+  },
+  {
+    "id": "Yutyrannus",
+    "name": "Yutyrannus",
+    "bp": "Yutyrannus_Character_BP_C",
+    "biome": "Murder_Snow",
+    "weight": 0.25,
+    "tameable": "Knockout"
+  },
+  {
+    "id": "Snow_Owl",
+    "name": "Snow Owl",
+    "bp": "Owl_Character_BP_C",
+    "biome": "Murder_Snow",
+    "weight": 0.35,
+    "tameable": "Knockout"
+  },
+  {
+    "id": "Managarmr",
+    "name": "Managarmr",
+    "bp": "IceJumper_Character_BP_C",
+    "biome": "Murder_Snow",
+    "weight": 0.18,
+    "tameable": "Knockout"
+  },
+  {
+    "id": "Rock_Drake",
+    "name": "Rock Drake",
+    "bp": "RockDrake_Character_BP_C",
+    "biome": "Aberrant_Cavern",
+    "weight": 0.15,
+    "tameable": "Egg_Steal"
+  },
+  {
+    "id": "Reaper_King",
+    "name": "Reaper King",
+    "bp": "Xenomorph_Character_BP_Male_C",
+    "biome": "Aberrant_Cavern",
+    "weight": 0.08,
+    "tameable": "Impregnation"
+  },
+  {
+    "id": "Shadowmane",
+    "name": "Shadowmane",
+    "bp": "LionfishLion_Character_BP_C",
+    "biome": "Emerald_Canopy",
+    "weight": 0.22,
+    "tameable": "Passive_FishBasket"
+  },
+  {
+    "id": "Giganotosaurus",
+    "name": "Giganotosaurus",
+    "bp": "Gigant_Character_BP_C",
+    "biome": "Great_Highlands",
+    "weight": 0.05,
+    "tameable": "Knockout"
+  },
+  {
+    "id": "Phoenix",
+    "name": "Phoenix",
+    "bp": "Phoenix_Character_BP_C",
+    "biome": "Sunscorched_Dunes",
+    "weight": 0.04,
+    "tameable": "Fire_Tame"
+  }
+]

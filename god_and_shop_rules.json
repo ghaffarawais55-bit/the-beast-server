@@ -1,0 +1,116 @@
+{
+  "currency_blueprint": "Blueprint'/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_EeryElement.PrimalItemResource_EeryElement'",
+  "currency_name": "Beast Royal Coin",
+  "console_tiers": {
+    "PAID_ADMIN": {
+      "theme": "Classic_Mobile_Enhanced",
+      "allow_in_dungeons": false,
+      "allowed_commands": [
+        "fly",
+        "walk",
+        "ghost",
+        "god",
+        "infinitestats",
+        "enemyinvisible",
+        "settimeofday",
+        "clearweather",
+        "healtarget",
+        "feedtarget",
+        "givestarterkit",
+        "gotoplayer",
+        "unstuckplayer",
+        "broadcastmsg"
+      ],
+      "blocked_commands": [
+        "gmsummon",
+        "spawndino",
+        "giveitemnum",
+        "forcetame",
+        "destroywilddinos",
+        "banplayer",
+        "mintbeastcoins"
+      ]
+    },
+    "OWNER_FULL": {
+      "theme": "Red_And_Gold_Luxury_Embedded",
+      "primary_color": "#990000",
+      "accent_color": "#FFD700",
+      "allow_in_dungeons": true,
+      "allowed_commands": [
+        "ALL_COMMANDS_UNLOCKED",
+        "spawndino",
+        "gmsummon",
+        "forcetame",
+        "tptoplayer",
+        "summonplayer",
+        "immortal",
+        "fly",
+        "ghost",
+        "killtarget",
+        "giveroyaltekset",
+        "mintbeastcoins",
+        "destroywilddinos",
+        "banplayer",
+        "kickplayer",
+        "saveworld",
+        "broadcastroyalgold"
+      ]
+    }
+  },
+  "shop_catalog": [
+    {
+      "id": "tek_suit_full",
+      "name": "Full Flying Tek Suit + Infinite Shield",
+      "price": 500,
+      "bp": "PrimalItemArmor_TekShirt"
+    },
+    {
+      "id": "wyvern_fire",
+      "name": "Lvl 300 Fire Wyvern (Tamed)",
+      "price": 350,
+      "bp": "Wyvern_Character_BP_Fire_C"
+    },
+    {
+      "id": "wyvern_lightning",
+      "name": "Lvl 300 Lightning Wyvern (Tamed)",
+      "price": 400,
+      "bp": "Wyvern_Character_BP_Lightning_C"
+    },
+    {
+      "id": "wyvern_ice",
+      "name": "Lvl 300 Ice Wyvern (Tamed)",
+      "price": 350,
+      "bp": "Ragnarok_Wyvern_Override_Ice_C"
+    },
+    {
+      "id": "snow_owl",
+      "name": "Lvl 300 Snow Owl (Healer)",
+      "price": 250,
+      "bp": "Owl_Character_BP_C"
+    },
+    {
+      "id": "yutyrannus",
+      "name": "Lvl 300 Yutyrannus (Boss Buffer)",
+      "price": 300,
+      "bp": "Yutyrannus_Character_BP_C"
+    },
+    {
+      "id": "rock_drake",
+      "name": "Lvl 300 Rock Drake + Tek Saddle",
+      "price": 450,
+      "bp": "RockDrake_Character_BP_C"
+    },
+    {
+      "id": "shadowmane",
+      "name": "Lvl 300 Shadowmane",
+      "price": 400,
+      "bp": "LionfishLion_Character_BP_C"
+    },
+    {
+      "id": "giga",
+      "name": "Lvl 300 Giganotosaurus",
+      "price": 600,
+      "bp": "Gigant_Character_BP_C"
+    }
+  ]
+}
